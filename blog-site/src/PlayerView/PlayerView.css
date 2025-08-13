@@ -1,0 +1,141 @@
+
+
+
+
+
+
+/* Admin Container */
+.admin-container {
+    text-align: center;
+    padding: 20px;
+    background: linear-gradient(to right, #1a1a2e, #16213e);
+    min-height: 100vh;
+    color: white;
+    font-family: 'Arial', sans-serif;
+  }
+  
+  /* Admin Header */
+  .admin-header {
+    background-color: #002f6c;
+    color: white;
+    padding: 15px;
+    font-size: 24px;
+    font-weight: bold;
+    border-radius: 10px;
+  }
+  
+  /* Admin Title */
+  .admin-title {
+    font-size: 30px;
+    font-weight: bold;
+    margin: 20px 0;
+    color: white;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+  }
+  
+  /* Admin Controls */
+  .admin-controls {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    width: 50%;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  
+  /* Admin Input Field */
+  .admin-input-field {
+    padding: 12px;
+    width: 90%;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+    background: rgba(255, 255, 255, 0.2);
+    color: white;
+    transition: 0.3s;
+    text-align: center;
+  }
+  
+  .admin-input-field::placeholder {
+    color: rgba(255, 255, 255, 0.7);
+  }
+  
+  .admin-input-field:focus {
+    background: rgba(255, 255, 255, 0.3);
+    box-shadow: 0 0 8px rgba(255, 255, 255, 0.5);
+  }
+  
+  /* Admin Button */
+  .admin-button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    background: #ffcc00;
+    color: black;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  .admin-button:hover {
+    background: #e6b800;
+    box-shadow: 0 0 8px rgba(255, 255, 255, 0.5);
+  }
+  
+  /* Admin Player List */
+  .admin-player-list {
+    margin-top: 20px;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  
+  .admin-player-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    margin-bottom: 10px;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+  }
+  
+  .admin-player-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 12px rgba(255, 255, 255, 0.3);
+  }
+  
+  .admin-player-name {
+    font-weight: bold;
+    color: #ffcc00;
+    text-transform: uppercase;
+  }
+  
+  .admin-delete-btn {
+    background: #ff4d4d;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  .admin-delete-btn:hover {
+    background: #cc0000;
+  }
+  

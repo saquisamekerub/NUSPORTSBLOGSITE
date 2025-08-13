@@ -1,0 +1,84 @@
+/* General Layout */
+.team-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    padding: 200px;
+    background: linear-gradient(to right, #141e30, #243b55);
+    margin-top: 80px;
+  }
+  
+  /* Card Styling */
+  .team-card {
+    background:  #82868f85;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    width: 45%;
+    min-width: 320px;
+  }
+  
+  .team-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+  }
+  
+  /* Titles */
+  .team-card h2 {
+    text-align: center;
+    font-size: 1.5rem;
+    color: #222;
+    margin-bottom: 15px;
+  }
+  
+  /* Table Styling */
+  .team-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+  }
+  
+  th, td {
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+    font-size: 1rem;
+  }
+  
+  th {
+    background: #007bff;
+    color: white;
+  }
+  
+  tr:hover {
+    background: #82868f85;
+    cursor: pointer;
+  }
+  
+  /* Top Players Chart */
+  .team-top-players {
+    text-align: center;
+  }
+  
+  /* Custom Y-Axis Tick for Player Images */
+  text {
+    font-weight: bold;
+  }
+  
+  @media (max-width: 768px) {
+    .team-card {
+      width: 100%;
+    }
+  }
+  
+
+  /* Player Image Styling */
+.player-img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%; /* Makes the image circular */
+    object-fit: cover; /* Ensures the image is properly cropped */
+    border: 2px solid white;
+}

@@ -1,0 +1,206 @@
+/* General Styles */
+.player-container {
+  text-align: center;
+  padding: 20px;
+  background: linear-gradient(to right, #141e30, #243b55);
+  min-height: 100vh;
+  color: white;
+  font-family: 'Arial', sans-serif;
+  margin-top: 80px;
+}
+
+/* Header */
+.player-header {
+  background-color: #002f6c;
+  color: white;
+  padding: 15px;
+  font-size: 24px;
+  font-weight: bold;
+  border-radius: 10px;
+}
+
+/* Page Title */
+.player-title {
+  font-size: 30px;
+  font-weight: bold;
+  margin: 20px 0;
+  color: white;
+  text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+}
+
+/* Sorting */
+.player-sort-container {
+  margin-bottom: 20px;
+}
+
+/* Controls Container */
+.player-controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+  padding: 15px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+/* Input Field */
+.player-input-field {
+  padding: 12px;
+  width: 220px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  outline: none;
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+  transition: 0.3s;
+  text-align: center;
+}
+
+.player-input-field::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.player-input-field:focus {
+  background: rgba(255, 255, 255, 0.3);
+  box-shadow: 0 0 8px rgba(255, 255, 255, 0.5);
+}
+
+/* Sort Dropdown */
+.player-sort {
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+  outline: none;
+}
+
+.player-sort:hover,
+.player-sort:focus {
+  background: rgba(255, 255, 255, 0.3);
+  box-shadow: 0 0 8px rgba(255, 255, 255, 0.5);
+}
+
+/* Dropdown Option Styling */
+.player-sort option {
+  background: white;
+  color: black;
+}
+
+/* Grid Layout */
+.player-grid-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 20px;
+  padding: 20px;
+  max-width: 2200px;
+  margin: 0 auto;
+}
+
+/* Person Card */
+.player-card {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+  text-align: center;
+  cursor: pointer;
+  transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+.player-card:hover {
+  transform: scale(1.08);
+  box-shadow: 0 6px 12px rgba(255, 255, 255, 0.3);
+}
+
+.player-person-img {
+  width: 180px;  /* Set width */
+  height: 200px;  /* Set height */
+  object-fit: cover;  /* Maintain aspect ratio while filling the container */
+  border-radius: 10px;
+  border: 3px solid white;
+}
+
+
+.player-person-name {
+  font-weight: bold;
+  color: #ffcc00;
+  margin-top: 10px;
+  text-transform: uppercase;
+}
+
+/* Modal Styles */
+.player-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.8);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.player-modal-content {
+  background: linear-gradient(to right, #002f6c, #00509e);
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 6px 12px rgba(255, 255, 255, 0.3);
+  text-align: center;
+  position: relative;
+  width: 400px;
+  color: white;
+}
+
+.player-close-btn {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 28px;
+  cursor: pointer;
+  color: #ff4d4d;
+  transition: 0.3s;
+}
+
+.player-close-btn:hover {
+  color: #cc0000;
+}
+
+.player-modal-img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  margin-bottom: 15px;
+  border: 4px solid #ffcc00;
+}
+
+.player-modal-player-name {
+  font-size: 26px;
+  font-weight: bold;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+  text-shadow: 2px 2px 5px rgba(255, 255, 255, 0.3);
+}
+
+.player-modal-player-detail {
+  font-size: 18px;
+  margin: 8px 0;
+  padding: 6px;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.2);
+  text-align: left;
+  padding-left: 15px;
+}
+
+.player-modal-player-detail strong {
+  color: #ffcc00;
+}

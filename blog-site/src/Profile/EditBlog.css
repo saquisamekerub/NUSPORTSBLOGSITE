@@ -1,0 +1,159 @@
+.create-blog-container {
+    padding: 40px;
+    background-color: #000;
+    color: #fff;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+h1 {
+    color: #f9c741;
+    font-size: 38px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.blog-item {
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    background-color: #222;
+    border-radius: 5px;
+    color: #fff;
+    width: 150%;
+    max-width: 800px;
+    margin-left: -55px;
+}
+
+.blog-item h3 {
+    margin: 0;
+    font-size: 20px;
+}
+
+.blog-item button {
+    padding: 10px 20px;
+    background-color: #f9c741 ;
+    color: #000;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    text-transform: uppercase;
+    font-size: 16px;
+}
+
+.blog-item button:hover {
+    background-color:  #eab33b ;
+}
+
+    .edit-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 100%;
+    max-width: 800px;
+    background-color: #222;
+    padding: 20px;
+    border-radius: 10px;
+    box-sizing: border-box;
+}
+
+.edit-form label {
+    color: #f9c741;
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+.edit-form input[type="text"],
+.edit-form input[type="date"],
+.edit-form textarea,
+.edit-form input[type="file"] {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: #444;
+    color: #fff;
+    box-sizing: border-box;
+    font-size: 16px;
+}
+
+.edit-form textarea {
+    height: 150px;
+}
+
+.edit-form img {
+    max-width: 100%;
+    border: 2px solid #444;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+.edit-form button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    text-transform: uppercase;
+    color: white;
+    flex: 1;
+    justify-content: flex-start; /* Align to the left side */
+     gap: 10px; /* Add space between the buttons */
+}
+
+.publish-btn {
+    width: 680px;
+    background-color:  #4CAF50;
+    margin-left: 10px;
+   
+}
+
+.publish-btn:hover {
+    background-color:#45a049 ;
+}
+
+.cancel-btn {
+    width: 680px ;
+    background-color: rgb(215, 83, 83);
+    margin-left: 10px;
+}
+
+.cancel-btn:hover {
+    background-color: rgb(190, 60, 60);
+}
+
+.edit-form select {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: #444;
+    color: #fff;
+    font-size: 16px;
+    box-sizing: border-box;
+    appearance: none; /* Remove default styling */
+}
+
+.edit-form select option {
+    background-color: #222;
+    color: #fff;
+    padding: 10px;
+}
+
+.edit-form select:focus {
+    outline: none;
+    border: 2px solid #f9c741;
+    background-color: #333;
+}
+
+.edit-form select:hover {
+    cursor: pointer;
+    background-color: #333;
+}

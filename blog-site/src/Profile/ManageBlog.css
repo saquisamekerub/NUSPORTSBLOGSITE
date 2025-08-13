@@ -1,0 +1,72 @@
+
+
+.managing-blogs {
+    padding: 20px;
+  }
+   
+  .manages {
+    color: #f9c741;
+    font-size: 37px;
+    margin-bottom: 20px;
+  }
+   
+  .manage-blogs-container {
+    padding: 20px;
+    background-color: #333;
+    color: #fff;
+    min-height: 100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    width: 100%;
+    box-sizing: border-box;
+    border-radius: 10px;
+  }
+   
+  .actions {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+  }
+   
+  .actions input {
+    padding: 5px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+  }
+   
+  .filter-button,
+  .delete-button {
+    padding: 6px 12px;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+  }
+   
+  .filter-button {
+    background-color: #4CAF50;
+    color: white;
+  }
+   
+  .delete-button {
+    background-color: #f44336;
+    color: white;
+  }
+   
+  .blogs-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+  }
+   
+  .blogs-table th,
+  .blogs-table td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: left;
+  }
+   
+  .blogs-table th {
+    background-color: #333;
+    color: white;
+  }

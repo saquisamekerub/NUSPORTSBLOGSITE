@@ -1,0 +1,108 @@
+/* Background *
+  
+
+
+  /* Container */
+  .logs-container {
+    width: 100%;
+    max-width: 650px;
+    background: #2c3e50;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.15);
+    margin-top: 100px;
+    margin-left: 500px;
+    margin-bottom: 100px;
+  }
+  
+  /* Heading */
+  .logs-container h2 {
+    text-align: center;
+    margin-bottom: 15px;
+    color: white;
+  }
+  
+  /* Controls Section */
+  .controls {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 15px;
+  }
+  
+  /* Filter & Sort Sections */
+  .filter-section, .sort-section {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  
+  .filter-section select, .sort-section select {
+    padding: 6px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    cursor: pointer;
+    background: white;
+    transition: all 0.3s ease;
+  }
+  
+  /* Logs List */
+  .logs-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  
+  /* Log Item */
+  .log-item {
+    display: flex;
+    align-items: center;
+    background: linear-gradient(to right, #141e30, #243b55);
+    padding: 12px;
+    border-radius: 8px;
+    box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease-in-out;
+  }
+  
+  .log-item:hover {
+    transform: scale(1.02);
+  }
+  
+  /* User Avatar */
+  .avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    margin-right: 10px;
+  }
+  
+  /* Log Content */
+  .log-content {
+    flex: 1;
+  }
+  
+  .user-name {
+    font-weight: bold;
+    color: #007bff;
+  }
+  
+  .action {
+    font-weight: bold;
+    color: #28a745;
+  }
+  
+  .log-time {
+    font-size: 12px;
+    color: gray;
+    margin-top: 5px;
+  }
+  
+  /* No Logs Message */
+  .no-logs {
+    text-align: center;
+    color: gray;
+  }
+  
+  
